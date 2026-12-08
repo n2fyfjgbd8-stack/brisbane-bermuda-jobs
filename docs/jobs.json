@@ -1,21 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T11:27:58+00:00",
-  "lastAttempt": "2026-12-07T11:27:58+00:00",
+  "lastUpdated": "2026-12-08T00:45:51+00:00",
+  "lastAttempt": "2026-12-08T00:45:51+00:00",
   "stale": false,
-  "sources": [],
+  "sources": [
+    "PeopleSeek"
+  ],
   "fetchErrors": [
-    "PeopleSeek (Brisbane, infrastructure engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Brisbane, systems engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Brisbane, network engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Brisbane, cloud engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Brisbane, system administrator): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Brisbane, IT support engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Bermuda, infrastructure engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Bermuda, systems engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Bermuda, network engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Bermuda, cloud engineer): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Bermuda, system administrator): HTTP Error 500: Internal Server Error",
-    "PeopleSeek (Bermuda, IT support engineer): HTTP Error 500: Internal Server Error",
     "Optional Adzuna API credentials are not configured"
   ],
   "jobs": []
