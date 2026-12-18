@@ -1,11 +1,21 @@
 {
-  "lastUpdated": "2026-12-18T12:32:59+00:00",
-  "lastAttempt": "2026-12-18T12:32:59+00:00",
+  "lastUpdated": "2026-12-18T17:52:53+00:00",
+  "lastAttempt": "2026-12-18T17:52:53+00:00",
   "stale": false,
-  "sources": [
-    "PeopleSeek"
-  ],
+  "sources": [],
   "fetchErrors": [
+    "PeopleSeek (Brisbane, infrastructure engineer): <urlopen error timed out>",
+    "PeopleSeek (Brisbane, systems engineer): <urlopen error timed out>",
+    "PeopleSeek (Brisbane, network engineer): <urlopen error timed out>",
+    "PeopleSeek (Brisbane, cloud engineer): <urlopen error timed out>",
+    "PeopleSeek (Brisbane, system administrator): <urlopen error timed out>",
+    "PeopleSeek (Brisbane, IT support engineer): <urlopen error timed out>",
+    "PeopleSeek (Bermuda, infrastructure engineer): <urlopen error timed out>",
+    "PeopleSeek (Bermuda, systems engineer): <urlopen error timed out>",
+    "PeopleSeek (Bermuda, network engineer): <urlopen error timed out>",
+    "PeopleSeek (Bermuda, cloud engineer): <urlopen error timed out>",
+    "PeopleSeek (Bermuda, system administrator): <urlopen error timed out>",
+    "PeopleSeek (Bermuda, IT support engineer): <urlopen error timed out>",
     "Optional Adzuna API credentials are not configured"
   ],
   "jobs": []
